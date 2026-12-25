@@ -1,6 +1,8 @@
 # World Prediction for 2030
 
-[![make.fun bounty](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
+[![make.fun](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
+[![rank](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/YHCNNK/makefun-world-prediction-2030/rank.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/YHCNNK/makefun-world-prediction-2030/reward.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
 Bounty: `u-bryanphan-funniest-one-line-world-prediction-for-183889e0`
 Repository: [`YHCNNK/makefun-world-prediction-2030`](https://github.com/YHCNNK/makefun-world-prediction-2030)
 
